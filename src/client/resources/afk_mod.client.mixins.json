@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"package": "com.example.afk_mod.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ClientLevelMixin",
+		"KeyboardHandlerMixin",
+		"MinecraftMixin",
+		"MouseHandlerMixin",
+		"ParticleEngineMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
